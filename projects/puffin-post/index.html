@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#25bcce">
+<title>Puffin Post · Winter Air Mail</title>
+<link rel="stylesheet" href="post.css">
+<script defer src="flight.js"></script>
+<script defer src="valley.js"></script>
+<script defer src="post.js"></script>
+</head><body>
+<main data-state="home" aria-label="Puffin Post">
+  <h1 class="reader">Puffin Post</h1>
+  <canvas id="scene" tabindex="0" role="img" aria-label="A puffin delivers winter letters by paper airplane" aria-describedby="how"></canvas>
+  <div class="tools">
+    <button class="round" id="sound" aria-label="Sound effects" aria-pressed="true">
+      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M3 11h5l7-6v20l-7-6H3z" fill="currentColor" stroke-width="2"/>
+      <path class="on" d="M19 10q4 5 0 10M23 6q7 9 0 18"/><path class="off" d="m20 12 6 6m0-6-6 6"/></svg>
+    </button>
+    <button class="round" id="help" aria-label="How to play">?</button>
+    <button class="round" id="pause" hidden aria-label="Pause flight">
+      <svg viewBox="0 0 30 30" aria-hidden="true"><path d="M10 7v16m10-16v16" stroke-width="6"/></svg>
+    </button>
+  </div>
+  <section id="hud" hidden aria-label="Flight details">
+    <span id="route"></span>
+    <span id="postage"><b aria-hidden="true">★</b> <span id="total"></span></span>
+    <span id="hearts" role="img"></span>
+    <span id="wind"></span><span id="fare"></span>
+    <progress max="100" aria-label="Route progress"></progress>
+  </section>
+  <section id="landing" aria-label="Route selection">
+    <div id="result" hidden><p id="status"></p><h2 id="outcome"></h2><p id="detail"></p></div>
+    <button id="start" disabled>
+      <svg viewBox="0 0 28 32" aria-hidden="true"><path d="M3 4q0-4 4-2l18 11q5 3 0 6L7 30q-4 2-4-2Z"/></svg>
+      <span id="label">Air mail…</span>
+    </button>
+    <p id="tip">Drag or use ↑ ↓ to steer</p>
+    <button id="home" hidden>Back to title</button>
+  </section>
+  <p id="voice" class="reader" aria-live="polite"></p>
+  <dialog aria-labelledby="guide">
+    <h2 id="guide">Flying school</h2>
+    <p id="how">Drag or tap to set your height. Use ↑ and ↓ or W and S on a keyboard.</p>
+    <p>Collect at least half the star stamps on each route. Avoid the striped balloons. Three bumps mean a retry.</p>
+    <p>Watch the wind arrow on routes 2 and 3. Press P or Escape to take a break.</p>
+    <button id="go">Got it</button>
+    <button id="again">Restart route</button>
+  </dialog>
+</main>
+</body></html>
